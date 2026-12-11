@@ -8,7 +8,8 @@ Reiniger's multiplane set-up and how they become cylinders around the audience. 
 index.html     the page
 style.css      the styling
 img/
-  glass-plates/  renders of the flat and cylindrical multiplane (labels are HTML, not in the images)
+  outpainting/   images of the outpainting of shot 345 (text is HTML, not in the images)
+  glass-plates/  renders of the flat and cylindrical multiplane + a historical photo (labels are HTML)
 ```
 
 ## View it locally
@@ -32,9 +33,11 @@ Every change pushed to `main` is published again automatically.
    Add a link to it in the `<nav>` at the top.
 3. Commit and push.
 
-Numbered markers on an image: wrap the image in `<div class="stage">` and add
-`<span class="marker" style="left:X%;top:Y%">1</span>` per label, with a `<ol class="legend">` below
-(see the Glass plates section).
+Labels on an image: wrap the image in `<div class="stage">`, add an `<svg class="leaders">` with one `<line>` and
+`<circle>` per label (in image pixels), and a `<span class="tag" style="left:X%;top:Y%">text</span>` at the end of
+each line (`class="tag left"` puts the text to the left of that point). See the Glass plates section.
+
+Web images are made with `scripts/tools/bouw_website_beelden.py` in the project folder (list of sources at the top).
 
 Keep images small: GitHub refuses files over 100 MB and Pages sites should stay under 1 GB. For video, use a short,
 compressed MP4 (or link to Vimeo/YouTube).
