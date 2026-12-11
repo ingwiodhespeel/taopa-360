@@ -3,235 +3,155 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TAOPA 360° · Reiniger's sea on a cylindrical screen</title>
-  <meta name="description" content="Process notes: turning a silhouette-film sea by Lotte Reiniger into a 360° projection, with glass-plate layers rebuilt as cylinders.">
+  <title>Where the Frame Ends · Reiniger in 360°</title>
+  <meta name="description" content="Working notes on remixing Lotte Reiniger's The Adventures of Prince Achmed (1926) for shared 360° cinema.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top">TAOPA 360°</a>
-    <a href="#principle">Principle</a>
-    <a href="#process">Process</a>
-    <a href="#credits">Credits</a>
+    <a class="brand" href="#top">Where the Frame Ends</a>
+    <a href="#glass-plates">Glass plates</a>
+    <a href="#about">About</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <h1>Reiniger's sea, <span>all the way around</span></h1>
-    <p class="lead">
-      TAOPA 360° is a respectful remix of a sea fragment from a silhouette film by Lotte Reiniger, made for a
-      cylindrical 360° screen. Her cut-out layers on glass plates become cylinders around the audience. This page
-      shares how it works and how the work is progressing.
-    </p>
-    <div class="facts">
-      <div><b>Screen</b>cylinder, radius 9.67 m, audience inside</div>
-      <div><b>Output</b>13414 × 1080 px, square pixels, 25 fps</div>
-      <div><b>3D</b>Blender (Cycles, central cylindrical panorama camera)</div>
-      <div><b>Post</b>After Effects: film grain, scratches, flicker</div>
-    </div>
+    <p class="kicker">Working notes · research through making</p>
+    <h1>Where the <span>Frame</span> Ends</h1>
+    <p class="sub">Remixing Lotte Reiniger's <i>The Adventures of Prince Achmed</i> (1926) for shared 360° cinema</p>
+    <p class="lead">What happens to a story when the spectator stands in the middle of it?</p>
+    <p>In the cinema, the frame decides what we see. On a round screen there is no frame: the audience chooses
+      where to look, and the image has to continue all the way around. We are remixing the oldest surviving animated
+      feature into a shared 360° experience. Every scene asks the same question in a different way: how do we fill
+      the space beyond Reiniger's frame, and how much of the result is still hers?</p>
+    <p>These notes follow the work as it unfolds.</p>
   </div>
 </header>
 
-<!-- =========================================================== PRINCIPLE -->
-<section id="principle">
+<!-- =========================================================== GLASS PLATES -->
+<section id="glass-plates">
   <div class="wrap">
-    <h2>The principle: from glass plates to cylinders</h2>
-    <p class="intro">
-      Reiniger animated her paper silhouettes on stacked glass plates and filmed straight through them: a
-      multiplane. For a round screen, every plate becomes a cylinder around the viewer, and a 360° camera in the
-      centre sees all layers at once. The same four layers, at the same distances, in both set-ups:
-    </p>
+    <h2>Glass plates, then and now</h2>
+    <p class="intro">In one sea scene we went furthest: a full reconstruction of the image, layer by layer. It echoes
+      the way Reiniger herself built depth, with paper silhouettes on stacked sheets of glass and a camera filming
+      straight through them: a multiplane set-up.</p>
 
+    <h3>Reiniger's set-up: flat plates, one frame</h3>
+    <figure class="marked">
+      <div class="stage">
+        <img src="img/glass-plates/flat_plates_3d.jpg" alt="Four glass plates with a sky, waves and a boat, in front of one camera" loading="lazy">
+        <span class="marker" style="left:15.0%;top:62.1%">1</span>
+        <span class="marker" style="left:26.4%;top:63.5%">2</span>
+        <span class="marker" style="left:35.8%;top:64.6%">3</span>
+        <span class="marker" style="left:45.5%;top:65.8%">4</span>
+        <span class="marker" style="left:52.0%;top:37.5%">B</span>
+        <span class="marker" style="left:70.2%;top:55.0%">C</span>
+      </div>
+      <ol class="legend">
+        <li><b>1</b>Background: sky and distant sea, farthest away</li>
+        <li><b>2</b>Far waves, close to the horizon</li>
+        <li><b>3</b>Middle waves</li>
+        <li><b>4</b>Near waves: closest, lowest in the image, covering the rest</li>
+        <li><b>B</b>The boat, a cut-out on the middle plate</li>
+        <li><b>C</b>The camera, looking in one direction through all plates</li>
+      </ol>
+    </figure>
+    <div class="cols">
+      <p>Each layer is a glass plate with cut-outs, transparent wherever nothing is placed. The farther a plate, the
+        closer its wave edge sits to the horizon. Sliding a plate sideways moves that layer; far plates move more slowly
+        than near ones, and that difference is what we read as depth.</p>
+      <p class="note">Drawn upright here for comparison. In Reiniger's studio the plates lay flat, with the camera
+        looking down from above.</p>
+    </div>
     <figure>
-      <img src="img/principle/flat_vs_cylindrical.jpg" alt="Flat glass plates in front of one camera, next to the same four layers as cylinders around a 360° camera" loading="lazy">
-      <figcaption>Left: the original set-up, flat glass plates in front of one camera, which sees one frame. Right:
-        the 360° version, cylinders around the viewer; the unrolled image wraps around the screen.</figcaption>
+      <img class="zoomable" src="img/glass-plates/flat_camera_view.jpg" alt="The camera's view: sky, three layers of waves and a sailing boat" loading="lazy" style="max-width:640px">
+      <figcaption>What the camera sees: one frame, with a left and a right edge. Whatever lies outside it does not exist.</figcaption>
     </figure>
 
+    <h3>For a round screen: plates become cylinders</h3>
+    <figure class="marked">
+      <div class="stage">
+        <img src="img/glass-plates/cylinders_3d.jpg" alt="The same four layers as concentric cylinders around a 360° camera, front cut away" loading="lazy">
+        <span class="marker" style="left:6.5%;top:45.0%">1</span>
+        <span class="marker" style="left:18.3%;top:55.8%">2</span>
+        <span class="marker" style="left:26.5%;top:56.7%">3</span>
+        <span class="marker" style="left:34.3%;top:56.6%">4</span>
+        <span class="marker" style="left:42.5%;top:31.0%">B</span>
+        <span class="marker" style="left:53.5%;top:44.1%">C</span>
+      </div>
+      <ol class="legend">
+        <li><b>1</b>Background cylinder: sky and distant sea</li>
+        <li><b>2</b>Far waves</li>
+        <li><b>3</b>Middle waves</li>
+        <li><b>4</b>Near waves</li>
+        <li><b>B</b>The boat, a cut-out on the middle cylinder</li>
+        <li><b>C</b>The 360° camera, where the spectator stands</li>
+      </ol>
+      <figcaption>Cutaway: the front of every cylinder is removed so that you can look inside.</figcaption>
+    </figure>
+    <div class="cols">
+      <p>Every plate is bent into a cylinder around the audience. A 360° camera in the centre stands where the
+        spectator stands and sees all layers at once. The rule for depth stays the same: the waves of the farthest
+        cylinder sit closest to the horizon, and the nearest cylinder lies lowest and covers the rest.</p>
+      <p>Movement becomes rotation: each cylinder turns at its own speed. And a repeating wave has to fit a whole
+        number of times around the room, or the place where the cylinder closes on itself becomes visible.</p>
+    </div>
     <figure>
-        <img src="img/principle/flat_4layers.jpg" alt="Flat multiplane with four glass plates" loading="lazy">
-        <figcaption>Flat multiplane: four glass plates (background, far waves, middle waves with the boat, near waves).</figcaption>
-      </figure>
-      <figure>
-        <img src="img/principle/cylindrical_4layers.jpg" alt="Cylindrical multiplane with four cylinders around a 360° camera" loading="lazy">
-        <figcaption>Cylindrical multiplane: the same layers as cylinders, with the unrolled 360° image below.</figcaption>
-      </figure>
+      <img class="zoomable" src="img/glass-plates/cylinders_360_view.jpg" alt="A long panoramic strip with sky, three layers of waves and a boat in the middle" loading="lazy">
+      <div class="axis"><span>← directly behind the audience</span><span>▲ front</span><span>directly behind the audience →</span></div>
+      <figcaption>What the 360° camera sees, unrolled. The strip wraps around the screen; its two ends meet behind the audience.</figcaption>
+    </figure>
+
+    <h3>What changes</h3>
+    <table class="compare">
+      <thead><tr><th></th><th>Flat (Reiniger, 1926)</th><th>Cylindrical (360°)</th></tr></thead>
+      <tbody>
+        <tr><th>Layer</th><td>rectangular glass plate</td><td>cylinder around the audience</td></tr>
+        <tr><th>Camera</th><td>looks in one direction</td><td>stands in the centre, sees all around</td></tr>
+        <tr><th>Frame edge</th><td>left and right</td><td>none: every layer closes on itself</td></tr>
+        <tr><th>Motion</th><td>a plate slides sideways</td><td>a cylinder rotates</td></tr>
+        <tr><th>Repeating waves</th><td>free</td><td>a whole number of times around</td></tr>
+        <tr><th>Depth</th><td>farther = closer to the horizon, slower</td><td>the same rule</td></tr>
+        <tr><th>Beyond the frame</th><td>does not exist</td><td>has to be made: Reiniger never drew it</td></tr>
+      </tbody>
+    </table>
+
+    <p class="closing">The cylinders make the principle simple, but they open up the questions of this project.
+      Reiniger's sea was made for a frame of a few dozen degrees; around the room it has to continue, close on itself
+      and keep varying without turning into a pattern. Shapes, colours and rhythm can be measured from the film. What
+      lies beyond the frame is our decision. A reconstruction like this is one degree of re-authorship among several
+      in the remix, next to reusing fragments of the film, hand-drawn additions and AI-aided outpainting.</p>
+    <p class="note">Diagrams at explanatory scale: distances do not match the venue. The boat is a silhouette from the film.</p>
   </div>
 </section>
 
-<!-- =========================================================== PROCESS -->
-<section id="process">
+<!--
+  ===== NEW SECTION: copy this block, paste it above the footer, fill it in. Images go in img/<section-name>/.
+<section id="section-name">
   <div class="wrap">
-    <h2>Process</h2>
-    <p class="intro">Notes and work images from the making of, oldest first. Shapes, colours and rhythm are
-      measured from the film, not invented.</p>
-
-    <!--
-      ===== TEMPLATE FOR A NEW ENTRY: copy this block, paste it at the bottom of the list, fill it in =====
-      Put the images in img/process/ (or run scripts/tools/bouw_website_beelden.py in the project folder).
-
-    <article class="entry">
-      <time datetime="2026-12-31">31 Dec 2026</time>
-      <div>
-        <h3>Title of the entry</h3>
-        <div class="tags"><span>tag</span><span>another tag</span></div>
-        <p>What was done, what was learned.</p>
-        <figure>
-          <img src="img/process/2026-12-31_name.jpg" alt="Short description of the image" loading="lazy">
-          <figcaption>Caption.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-      Two images side by side: wrap both <figure> elements in <div class="pair"> … </div>.
-      A video: <video src="video/name.mp4" controls muted playsinline style="width:100%"></video>
-    -->
-
-    <article class="entry">
-      <time datetime="2026-12-01">1 Dec 2026</time>
-      <div>
-        <h3>Looking closely at the source</h3>
-        <div class="tags"><span>analysis</span><span>film</span></div>
-        <p>Every wave shot was laid out frame by frame. Contact sheets like this one show how few cut-out layers
-          Reiniger needs for a stormy sea, and how the camera follows the boat while the wave layers themselves
-          change shape.</p>
-        <figure>
-          <img src="img/process/2026-12-01_contact_sheet_clip3.jpg" alt="Eight frames of a shot with a sailing boat on rolling waves" loading="lazy">
-          <figcaption>Eight frames spread over one shot (clip 3).</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <article class="entry">
-      <time datetime="2026-12-01">1 Dec 2026</time>
-      <div>
-        <h3>Measure, don't invent</h3>
-        <div class="tags"><span>analysis</span><span>waves</span></div>
-        <p>A first storm built from mathematical waves looked regular and lifeless: not Reiniger. So we went back
-          to the film. After removing the vignette, edges were classified by the size of the jump in brightness,
-          which separates the glass plates. The measurement also revealed that this passage is a cycle: frames 20
-          and 74 are almost identical.</p>
-        <div class="pair">
-          <figure>
-            <img src="img/process/2026-12-01_math_waves_rejected.jpg" alt="Regular triangular waves generated mathematically" loading="lazy">
-            <figcaption>Rejected: waves from formulas, too regular.</figcaption>
-          </figure>
-          <figure>
-            <img src="img/process/2026-12-01_edges_by_step.jpg" alt="Film frames with coloured edges per glass plate" loading="lazy">
-            <figcaption>Edges measured in the film, coloured per plate (red = near, yellow and cyan = far).</figcaption>
-          </figure>
-        </div>
-        <figure>
-          <img src="img/process/2026-12-01_cycle_frame20_vs_74.jpg" alt="Frame 20 and frame 74 side by side, nearly identical" loading="lazy">
-          <figcaption>Frame 20 and frame 74: Reiniger animated this passage as a cycle of 54 frames.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <article class="entry">
-      <time datetime="2026-12-01">1 Dec 2026</time>
-      <div>
-        <h3>From film frame to vector plates</h3>
-        <div class="tags"><span>vector</span><span>layers</span></div>
-        <p>From the measured edges, every plate becomes one smooth vector curve with a flat colour taken from the
-          film. Wrapped around the room as cylinders, this gave a first 360° strip: Reiniger's hills all around the
-          audience, but repeating too obviously and with errors at the front.</p>
-        <figure>
-          <img src="img/process/2026-12-01_film_vs_vector_plates.jpg" alt="Film frame next to the same moment rebuilt from vector plates" loading="lazy">
-          <figcaption>Left the film, right the same moment rebuilt from opaque vector plates.</figcaption>
-        </figure>
-        <figure>
-          <img src="img/process/2026-12-01_first_360_strip.jpg" alt="Three moments of a wide 360° strip with waves and a boat" loading="lazy">
-          <figcaption>First 360° strip from Blender, three moments.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <article class="entry">
-      <time datetime="2026-12-01">1 Dec 2026</time>
-      <div>
-        <h3>Transition from the calm sea to the boat</h3>
-        <div class="tags"><span>Blender</span><span>transition</span></div>
-        <p>A test render checks that the switch from the calm sea to the boat close-up stays hidden behind the
-          rising waves.</p>
-        <figure>
-          <img src="img/process/2026-12-01_transition_test.jpg" alt="Six moments of a transition, waves rising in front of a small boat" loading="lazy">
-          <figcaption>Transition test: six moments, top to bottom.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <article class="entry">
-      <time datetime="2026-12-01">1–4 Dec 2026</time>
-      <div>
-        <h3>A wave editor of our own</h3>
-        <div class="tags"><span>tool</span><span>tracing</span></div>
-        <p>Automatic edge detection fails around the boat, in the vignette and for the farthest plate; the eye is
-          more reliable. So we built a small browser tool: every plate is one Bézier line that travels with the
-          wave, corrected frame by frame over the film. Crests are marked, so that later the same wave can be
-          matched between shots, from calm to storm. A check panel lists suspicious jumps.</p>
-        <div class="pair">
-          <figure>
-            <img src="img/process/2026-12-01_wave_editor.jpg" alt="Wave editor: coloured lines over a film frame" loading="lazy">
-            <figcaption>The editor: lines per plate over the film; crests as diamonds.</figcaption>
-          </figure>
-          <figure>
-            <img src="img/process/2026-12-04_wave_editor_check_panel.jpg" alt="Wave editor with a list of warnings" loading="lazy">
-            <figcaption>Check panel: click a warning to jump to that frame.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </article>
-
-    <article class="entry">
-      <time datetime="2026-12-04">4 Dec 2026</time>
-      <div>
-        <h3>Foam</h3>
-        <div class="tags"><span>tool</span><span>foam</span></div>
-        <p>In the storm shots the white foam has almost the same tint as the sky. A high-contrast grade of the
-          footage makes it visible; from it the tool derives an automatic foam mask per frame, which can then be
-          corrected with a brush and eraser.</p>
-        <figure>
-          <img src="img/process/2026-12-04_foam_old_vs_highcontrast.jpg" alt="Two versions of a foam mask in red over a splash against a rock" loading="lazy">
-          <figcaption>Foam mask in red. Left: first estimate from the ungraded film. Right: from the high-contrast grade.</figcaption>
-        </figure>
-        <figure>
-          <img src="img/process/2026-12-04_foam_mode.jpg" alt="Wave editor in foam mode with brush settings" loading="lazy">
-          <figcaption>Foam mode in the editor: automatic mask in cyan, painted corrections on a separate layer.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <article class="entry">
-      <time datetime="2026-12-05">5 Dec 2026</time>
-      <div>
-        <h3>Same wave, wilder</h3>
-        <div class="tags"><span>analysis</span><span>interpolation</span></div>
-        <p>Two shots share the same choreography, but in the second one the near wave was re-animated: its crest is
-          about 40 % narrower and the angle at the top is about 81° instead of 128°. This pair shows exactly what
-          Reiniger changed to make a wave wilder, which is useful for interpolating gradually from calm to storm.</p>
-        <figure>
-          <img src="img/process/2026-12-05_crest_clip3_vs_clip4.jpg" alt="Measured crest of the near wave in two shots" loading="lazy">
-          <figcaption>Top: the first shot, rounded crest. Bottom: the re-animated shot, higher and sharper. Cyan circle = measured crest.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <!-- New entries go here (copy the template above). -->
-
+    <h2>Title</h2>
+    <p class="intro">Introduction.</p>
+    <figure>
+      <img class="zoomable" src="img/section-name/image.jpg" alt="Short description" loading="lazy">
+      <figcaption>Caption.</figcaption>
+    </figure>
+    <p>Text.</p>
   </div>
 </section>
+  Also add a link to the section in the <nav> at the top.
+-->
 
-<!-- =========================================================== CREDITS -->
-<footer id="credits">
+<!-- =========================================================== ABOUT -->
+<footer id="about">
   <div class="wrap">
-    <h2>Credits</h2>
-    <p>TAOPA 360° · LUCA Three Sixty. <!-- Add names and roles here. --></p>
-    <p>Based on a sea fragment from a silhouette film by Lotte Reiniger. Film frames are shown for documentation
-      of the process; all rights to the original film remain with their holders.</p>
+    <h2>About</h2>
+    <p><i>Where the Frame Ends</i> is a research-through-making project at LUCA School of Arts, Belgium, remixing
+      Lotte Reiniger's <i>Die Abenteuer des Prinzen Achmed</i> (1926) for a cylindrical 360° screen.</p>
+    <p>Images from the film are shown for research and documentation; all rights to the original remain with their
+      holders.</p>
   </div>
 </footer>
 

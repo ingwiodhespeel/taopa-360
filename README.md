@@ -1,15 +1,14 @@
-# TAOPA 360° · process page
+# Where the Frame Ends · working notes
 
-A static web page (plain HTML and CSS, no build step) about TAOPA 360°: a remix of a sea fragment from a silhouette
-film by Lotte Reiniger for a cylindrical 360° screen. It explains the cylindrical multiplane principle and collects
-notes and images from the process.
+A static web page (plain HTML and CSS, no build step) with working notes on remixing Lotte Reiniger's
+*The Adventures of Prince Achmed* (1926) for shared 360° cinema. For now it shows one topic: the glass plates of
+Reiniger's multiplane set-up and how they become cylinders around the audience. More sections are added one by one.
 
 ```
 index.html     the page
 style.css      the styling
 img/
-  principle/   explanatory images
-  process/     work images, named YYYY-MM-DD_name.jpg
+  glass-plates/  renders of the flat and cylindrical multiplane (labels are HTML, not in the images)
 ```
 
 ## View it locally
@@ -26,12 +25,16 @@ Open `index.html` in a browser.
 
 Every change pushed to `main` is published again automatically.
 
-## Add a process entry
+## Add a section
 
-1. Put the image(s) in `img/process/`, named `YYYY-MM-DD_short-name.jpg` (JPEG, at most ±2400 px wide).
-2. In `index.html`, copy the commented **template** at the top of the Process section and paste it where it says
-   `New entries go here`. Fill in the date, title, text and image paths.
+1. Put the images in `img/<section-name>/` (JPEG, at most ±2400 px wide).
+2. In `index.html`, copy the commented **NEW SECTION** block, paste it above the footer and fill it in.
+   Add a link to it in the `<nav>` at the top.
 3. Commit and push.
+
+Numbered markers on an image: wrap the image in `<div class="stage">` and add
+`<span class="marker" style="left:X%;top:Y%">1</span>` per label, with a `<ol class="legend">` below
+(see the Glass plates section).
 
 Keep images small: GitHub refuses files over 100 MB and Pages sites should stay under 1 GB. For video, use a short,
 compressed MP4 (or link to Vimeo/YouTube).
