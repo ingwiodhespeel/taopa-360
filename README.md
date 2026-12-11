@@ -46,3 +46,6 @@ with a poster image, H.264 with `+faststart`, a few hundred kB.
 
 Keep images small: GitHub refuses files over 100 MB and Pages sites should stay under 1 GB. For video, use a short,
 compressed MP4 (or link to Vimeo/YouTube).
+
+Give every `<img>` and `<video>` its `width` and `height` (the file's pixel size). Without them the page shifts while
+images load and the menu links land in the wrong place.
