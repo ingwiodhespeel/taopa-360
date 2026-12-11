@@ -137,6 +137,9 @@ ol.build { list-style: none; padding: 0; margin: 0 0 40px; }
 .degbar span { position: absolute; top: -2px; border-top: 3px solid var(--accent); padding-top: 4px; text-align: center;
   font-size: 13px; color: var(--accent); white-space: nowrap; }
 
+p.wip { border-left: 3px solid var(--accent); padding: 6px 0 6px 14px; color: var(--muted); max-width: 780px; margin: 0 0 18px; }
+p.wip b { color: var(--accent); }
+
 /* video in a figure */
 figure video { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); background: #000; }
 /* colour key in a caption */
