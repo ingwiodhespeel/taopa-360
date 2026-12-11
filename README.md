@@ -1,8 +1,8 @@
 # Where the Frame Ends · working notes
 
-A static web page (plain HTML and CSS, no build step) with working notes on remixing Lotte Reiniger's
-*The Adventures of Prince Achmed* (1926) for shared 360° cinema. For now it shows one topic: the glass plates of
-Reiniger's multiplane set-up and how they become cylinders around the audience. More sections are added one by one.
+A static web page (plain HTML and CSS, no build step) with working notes on bringing Lotte Reiniger's
+*The Adventures of Prince Achmed* (1926) to shared 360° cinema. Sections: outpainting, glass plates (multiplane →
+cylinders) and waves (tracing, stitching, from strip to ring). More sections are added one by one.
 
 ```
 index.html     the page
@@ -10,6 +10,7 @@ style.css      the styling
 img/
   outpainting/   images of the outpainting of shot 345 (text is HTML, not in the images)
   glass-plates/  renders of the flat and cylindrical multiplane + a historical photo (labels are HTML)
+  waves/         tracing tool, stitched strips, movement graph, 360° ring + two short videos (no text in them)
 ```
 
 ## View it locally
@@ -37,7 +38,9 @@ Labels on an image: wrap the image in `<div class="stage">`, add an `<svg class=
 `<circle>` per label (in image pixels), and a `<span class="tag" style="left:X%;top:Y%">text</span>` at the end of
 each line (`class="tag left"` puts the text to the left of that point). See the Glass plates section.
 
-Web images are made with `scripts/tools/bouw_website_beelden.py` in the project folder (list of sources at the top).
+Web images are made with `scripts/tools/bouw_website_beelden.py` in the project folder (list of sources at the top);
+the Waves images and videos with `scripts/tools/bouw_website_golven.py`. Videos: `<video autoplay muted loop playsinline>`
+with a poster image, H.264 with `+faststart`, a few hundred kB.
 
 Keep images small: GitHub refuses files over 100 MB and Pages sites should stay under 1 GB. For video, use a short,
 compressed MP4 (or link to Vimeo/YouTube).

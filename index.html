@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Where the Frame Ends · Reiniger in 360°</title>
-  <meta name="description" content="Working notes on remixing Lotte Reiniger's The Adventures of Prince Achmed (1926) for shared 360° cinema.">
-  <link rel="stylesheet" href="style.css?v=202612111613">
+  <meta name="description" content="Working notes on bringing Lotte Reiniger's The Adventures of Prince Achmed (1926) to shared 360° cinema.">
+  <link rel="stylesheet" href="style.css?v=202612111716">
 </head>
 <body>
 
@@ -14,6 +14,7 @@
     <a class="brand" href="#top">Where the Frame Ends</a>
     <a href="#outpainting">Outpainting</a>
     <a href="#glass-plates">Glass plates</a>
+    <a href="#waves">Waves</a>
     <a href="#about">About</a>
   </div>
 </nav>
@@ -58,7 +59,7 @@
 <!-- =========================================================== OUTPAINTING -->
 <section id="outpainting">
   <div class="wrap">
-    <p class="degree">Degree of re-authorship: extending the frame</p>
+    <p class="degree">Extending the frame</p>
     <h2>Outpainting: shot 345</h2>
     <p class="intro">Extending the film frame to complete the silhouettes of Aladdin and the Sorcerer.</p>
 
@@ -113,10 +114,10 @@
 <!-- =========================================================== GLASS PLATES -->
 <section id="glass-plates">
   <div class="wrap">
-    <p class="degree">Degree of re-authorship: full reconstruction</p>
+    <p class="degree">Rebuilding the image in layers</p>
     <h2>Glass plates, then and now</h2>
-    <p class="intro">For one sea scene we went furthest: a full reconstruction of the image, layer by layer, on
-      concentric cylinders. It borrows the logic of Reiniger's own multiplane set-up.</p>
+    <p class="intro">For one sea scene, widening the frame was not enough: the image is rebuilt layer by layer on
+      concentric cylinders, following the logic of Reiniger's own multiplane set-up.</p>
 
     <h3>1926: glass on several levels</h3>
     <div class="photo-row">
@@ -215,16 +216,126 @@
         <tr><th>Motion</th><td>a plate slides sideways</td><td>a cylinder rotates</td></tr>
         <tr><th>Repeating waves</th><td>free</td><td>a whole number of times around</td></tr>
         <tr><th>Depth</th><td>farther = closer to the horizon, slower</td><td>the same rule</td></tr>
-        <tr><th>Beyond the frame</th><td>does not exist</td><td>has to be made: Reiniger never drew it</td></tr>
+        <tr><th>Beyond the frame</th><td>does not exist</td><td>has to grow out of what is inside the frame</td></tr>
       </tbody>
     </table>
 
     <p class="closing">The cylinders make the principle simple, but they do not answer the real question. Reiniger's
       sea was made for a frame of a few dozen degrees; around the room it has to continue, close on itself and keep
-      varying without turning into a pattern. Shapes, colours and rhythm can be measured from the film. What lies
-      beyond the frame is our decision.</p>
+      varying without turning into a pattern. Reiniger never drew what lies beyond the frame, so it has to grow out
+      of what she did draw: shapes, colours and rhythm, measured from the film.</p>
     <p class="note">The diagrams are at explanatory scale: distances do not match the venue. The boat is a silhouette
       from the film.</p>
+  </div>
+</section>
+
+<!-- =========================================================== WAVES -->
+<section id="waves">
+  <div class="wrap">
+    <p class="degree">Measuring the movement</p>
+    <h2>Reading the waves, frame by frame</h2>
+    <p class="intro">Around the room, the sea should move the way Reiniger moved it. So the waves are not redrawn
+      from scratch: they are traced from her frames, and the movement is measured from those tracings. The example
+      is one shot of the storm: 55 frames, three layers of waves.</p>
+
+    <div class="step">
+      <h3>1 · Tracing by hand</h3>
+      <figure>
+        <div class="stage">
+          <img src="img/waves/editor.jpg" alt="The tracing tool: a film frame with a boat on a wave; a pink curve with points follows the edge of the near wave and continues beyond the frame; thinner green and blue curves follow the waves further back; below, a timeline with three rows" loading="lazy">
+          <svg class="leaders" viewBox="0 0 2400 1500" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="1548" y1="732" x2="2100" y2="300"/><circle cx="1548" cy="732" r="8"/>
+            <line x1="303" y1="1053" x2="303" y2="1190"/><circle cx="303" cy="1053" r="8"/>
+            <line x1="2160" y1="803" x2="2160" y2="700"/><circle cx="2160" cy="803" r="8"/>
+          </svg>
+          <span class="tag left" style="left:98%;top:18%">Points placed by hand on the near wave</span>
+          <span class="tag" style="left:2%;top:81%">Beyond the frame: an estimate</span>
+          <span class="tag left" style="left:98%;top:45%">Far and middle waves</span>
+        </div>
+        <figcaption>The tracing tool, here on a later shot. Below the image, one row per layer of waves; the white
+          marks are keyframes.</figcaption>
+      </figure>
+      <p>A small browser tool, built for this project, shows one film frame at a time. For each layer of waves we place
+        a few points along its edge and move them until the curve sits on the film. Points are set on keyframes; in
+        between, the tool follows the curve, and frames that need a second look are flagged. Outside the frame the
+        curve is only a guess: there, the film shows nothing.</p>
+    </div>
+
+    <div class="step">
+      <h3>2 · Stitching: one long plate from many short views</h3>
+      <p>Each frame shows only a 1420-pixel slice of a plate. Because the plate slides, the next frame shows a slightly
+        different slice. Shift every tracing back by the distance its plate has moved, and the slices fall onto one long
+        strip: for the near waves almost three frames wide.</p>
+      <figure>
+        <div class="stage">
+          <img class="zoomable" src="img/waves/stitched_strips.jpg" alt="Three long wave strips, one per layer, each built from the overlapping tracings of all 55 frames" loading="lazy">
+          <span class="tag left" style="left:39%;top:14%">Far waves · 2574 px</span>
+          <span class="tag left" style="left:39%;top:54%">Middle waves · 2656 px</span>
+          <span class="tag" style="left:14%;top:73%">Near waves · 3851 px</span>
+        </div>
+        <figcaption>The three stitched plates. Dots: the hand tracings of all 55 frames (purple = first, yellow = last).
+          White line: the stitched edge. Dotted box: the width of one film frame. Between the dashed lines: the stretch
+          that will repeat around the room.</figcaption>
+      </figure>
+      <p>Once each frame may slide, rise or fall, and tilt slightly, the tracings agree to within 3–4 pixels: about the
+        precision of tracing by hand. The waves themselves keep their shape. Reiniger moved rigid cut-out waves; she did
+        not redraw them frame by frame.</p>
+      <figure>
+        <video src="img/waves/check_film_vs_model.mp4" poster="img/waves/check_film_vs_model.jpg" autoplay muted loop playsinline aria-label="Side by side: the film with three coloured edges drawn over the waves, and the same waves rebuilt as flat layers"></video>
+        <figcaption><b>A check.</b> Left: the film, with the edges of the stitched waves drawn over it, moved as measured.
+          Right: the rebuilt waves on their own.</figcaption>
+      </figure>
+
+      <h3>What the plates did</h3>
+      <figure>
+        <div class="stage">
+          <img class="zoomable" src="img/waves/movement_per_plate.jpg" alt="Three graphs over frames 20 to 74: sideways movement per frame, height and tilt of the far, middle and near plates" loading="lazy">
+          <span class="tag" style="left:6%;top:6%">Slide per frame (px)</span>
+          <span class="tag" style="left:6%;top:37%">Rise and fall (px, up = +)</span>
+          <span class="tag" style="left:6%;top:68%">Tilt (degrees)</span>
+        </div>
+        <figcaption>Frame 20 to 74, per plate:
+          <span class="key" style="--c:#3fbf7f">far</span>
+          <span class="key" style="--c:#5b9bff">middle</span>
+          <span class="key" style="--c:#ff4fb8">near</span></figcaption>
+      </figure>
+      <p>The measurements read like a record of her hands. The far and middle plates slide at a steady 21–22 pixels per
+        frame. The near plate moves about twice as fast, in pushes rather than at an even pace. Meanwhile every plate
+        rises and falls by a few dozen pixels and tilts by up to four degrees, slowly, each in its own rhythm.</p>
+    </div>
+
+    <div class="step">
+      <h3>3 · From a strip to a ring</h3>
+      <p>Around the room a wave cannot simply stop: it has to arrive back where it started. In each strip we look for
+        the point where the shape begins to repeat. That stretch is then fitted a whole number of times around the ring,
+        stretched or squeezed by a few percent.</p>
+      <div class="table-scroll"><table class="compare numbers">
+        <thead><tr><th></th><th>Repeats after</th><th>Fits around</th><th>Becomes</th><th>A crest passes every</th><th>One full turn</th></tr></thead>
+        <tbody>
+          <tr><th>Far waves</th><td>1618 px</td><td>8.29 ×</td><td>8 × (+3.6 %)</td><td>3.2 s</td><td>25 s</td></tr>
+          <tr><th>Middle waves</th><td>1763 px</td><td>7.61 ×</td><td>8 × (−4.9 %)</td><td>3.3 s</td><td>26 s</td></tr>
+          <tr><th>Near waves</th><td>2496 px</td><td>5.37 ×</td><td>5 × (+7.5 %)</td><td>2.3 s</td><td>12 s</td></tr>
+        </tbody>
+      </table></div>
+      <p>The crests set the tempo. When a layer is stretched, its speed is stretched with it, so a crest still passes
+        the front as often as in the film. Each layer turns at its own speed: the near waves go round in 12 seconds, the
+        far waves in 25.</p>
+      <figure>
+        <div class="pano" role="img" aria-label="The three wave rings unrolled into one strip; it continues endlessly"
+             style="background-image:url(img/waves/clip3_360_ring.jpg);aspect-ratio:3600/201"></div>
+        <div class="ruler-wrap" aria-hidden="true"><div class="ruler"></div></div>
+        <figcaption>The three rings around the room, unrolled. <b>Drag it</b> to turn around.</figcaption>
+      </figure>
+      <figure>
+        <video src="img/waves/ring_turning.mp4" poster="img/waves/ring_turning.jpg" autoplay muted loop playsinline aria-label="The rings turning: the whole strip at the top, the front view below"></video>
+        <figcaption><b>The rings turning</b>, each at its average speed from the film (10 s). Top: the whole ring; the
+          box marks the front. Below: the front, the same view as the film frame.</figcaption>
+      </figure>
+      <p>In this first test every ring turns evenly. The next step is to give back what the measurements show: the
+        pushes of the near plate, the slow rise and fall of each layer. A tilt cannot travel around a closed ring as it
+        is; it may become a slow swell instead. The aim is a sea that never quite repeats, with Reiniger's uneven pulse.</p>
+    </div>
+    <p class="note">Measured from one shot of the storm (frames 20–74). Tracing tool and analysis: our own scripts.</p>
   </div>
 </section>
 
@@ -232,7 +343,7 @@
   ===== NEW SECTION: copy this block, paste it above the footer, fill it in. Images go in img/<section-name>/.
 <section id="section-name">
   <div class="wrap">
-    <p class="degree">Degree of re-authorship: ...</p>
+    <p class="degree">Short kicker: what this step does</p>
     <h2>Title</h2>
     <p class="intro">Introduction.</p>
     <figure>
@@ -249,8 +360,8 @@
 <footer id="about">
   <div class="wrap">
     <h2>About</h2>
-    <p><i>Where the Frame Ends</i> is a research-through-making project at LUCA School of Arts, Belgium, remixing
-      Lotte Reiniger's <i>Die Abenteuer des Prinzen Achmed</i> (1926) for a cylindrical 360° screen.</p>
+    <p><i>Where the Frame Ends</i> is a research-through-making project at LUCA School of Arts, Belgium, bringing
+      Lotte Reiniger's <i>Die Abenteuer des Prinzen Achmed</i> (1926) to a cylindrical 360° screen.</p>
     <p>Images from the film and historical photographs are shown for research and documentation; all rights remain
       with their holders.</p>
   </div>
